@@ -8,24 +8,22 @@ My core stack is **TypeScript, React, Node.js and MongoDB**. I like integrating 
 
 [Portfolio](https://www.webbyphil.net/) · [LinkedIn](https://www.linkedin.com/in/philippe-le-goff-35a12319a/) · [Email](mailto:webbyphil65@gmail.com) · [Français](README.fr.md)
 
-## Featured: Reflexx
+## Featured: Komori
 
-**A loyalty platform across web, mobile and API.**
+**A personal reading room for manga, manhwa, manhua and anime.**
 
-I co-build Reflexx with two other engineers and coordinate the technical roadmap. Angular and Flutter interfaces connect to a TypeScript/Express API backed by Prisma and PostgreSQL, covering merchant programs, points and rewards.
+Komori brings discovery, a personal library, chapter updates and reading progress together in a responsive application. It uses Next.js, TypeScript, a Fastify API and SQLite.
 
-[![Reflexx merchant dashboard with synthetic demonstration data](assets/reflexx-overview.png)](https://github.com/PhilLeGoff/reflexx)
+![Komori reading room on desktop with demonstration data](assets/komori-home-desktop.png)
 
 <details>
-<summary>Explore the loyalty statistics view</summary>
+<summary>View the mobile reading room</summary>
 
-![Reflexx loyalty statistics with synthetic demonstration data](assets/reflexx-statistics.png)
+![Komori reading room on mobile with demonstration data](assets/komori-home-mobile.png)
 
 </details>
 
-*Real dashboard captured locally with synthetic demonstration data. All displayed figures are illustrative.*
-
-[Explore the case study →](https://github.com/PhilLeGoff/reflexx)
+*Screenshots show the application with isolated demonstration data.*
 
 ## Selected projects
 

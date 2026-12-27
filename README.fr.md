@@ -6,24 +6,22 @@ Développeur full-stack basé à **Lyon**, avec plus de deux ans d’expérience
 
 Mon socle est **TypeScript, React, Node.js et MongoDB**. J’aime intégrer l’IA lorsque cela sert un usage concret : traiter des documents, retrouver une information, analyser un récit ou préparer un travail à valider par une personne.
 
-## Projet principal : Reflexx
+## Projet principal : Komori
 
-**Une plateforme de fidélité entre web, mobile et API.**
+**Un espace personnel pour lire des mangas, manhwas et manhuas et suivre des animés.**
 
-Je co-développe Reflexx avec deux autres ingénieurs et je coordonne sa feuille de route technique. Les interfaces Angular et Flutter se connectent à une API TypeScript/Express, adossée à Prisma et PostgreSQL, pour gérer les programmes commerçants, les points et les récompenses.
+Komori réunit découverte, bibliothèque personnelle, nouveautés et progression de lecture dans une application adaptée aux différents écrans. Elle utilise Next.js, TypeScript, une API Fastify et SQLite.
 
-[![Tableau de bord commerçant Reflexx avec données de démonstration fictives](assets/reflexx-overview.png)](https://github.com/PhilLeGoff/reflexx)
+![Espace de lecture Komori sur ordinateur avec des données de démonstration](assets/komori-home-desktop.png)
 
 <details>
-<summary>Voir les statistiques de fidélité</summary>
+<summary>Voir l’espace de lecture sur mobile</summary>
 
-![Statistiques de fidélité Reflexx avec données de démonstration fictives](assets/reflexx-statistics.png)
+![Espace de lecture Komori sur mobile avec des données de démonstration](assets/komori-home-mobile.png)
 
 </details>
 
-*Interface réelle capturée localement avec des données fictives. Tous les chiffres affichés sont illustratifs.*
-
-[Découvrir l’étude de cas →](https://github.com/PhilLeGoff/reflexx/blob/main/docs/CASE_STUDY.fr.md)
+*Captures de l’application avec des données de démonstration isolées.*
 
 ## Autres projets
 
