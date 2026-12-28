@@ -14,11 +14,10 @@ My core stack is **TypeScript, React, Node.js and MongoDB**. I like integrating 
 
 Komori brings discovery, a personal library, chapter updates and reading progress together in a responsive application. It uses Next.js, TypeScript, a Fastify API and SQLite.
 
-![Komori anime discovery on desktop with demonstration data](assets/komori-anime-desktop.png)
-
-<img src="assets/komori-manhwa-mobile.png" alt="Komori manhwa and manga discovery on mobile with demonstration data" width="390">
-
-*Screenshots show the application with isolated demonstration data.*
+<p>
+  <img src="assets/komori-catalogue-desktop.png" alt="Komori manga and manhwa catalogue on desktop" height="300">
+  <img src="assets/komori-reading-mobile.png" alt="Komori reading room on mobile" height="300">
+</p>
 
 ## Selected projects
 
