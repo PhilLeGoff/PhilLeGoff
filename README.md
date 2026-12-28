@@ -19,7 +19,7 @@ Komori brings discovery, a personal library, chapter updates and reading progres
   <img src="assets/komori-reading-mobile.png" alt="Komori reading room on mobile" height="300">
 </p>
 
-## Selected projects
+## Selected public projects
 
 | Project | What I worked on |
 | --- | --- |

@@ -17,7 +17,7 @@ Komori réunit découverte, bibliothèque personnelle, nouveautés et progressio
   <img src="assets/komori-reading-mobile.png" alt="Espace de lecture Komori sur mobile" height="300">
 </p>
 
-## Autres projets
+## Projets publics sélectionnés
 
 - [Dispatch](https://github.com/PhilLeGoff/dispatch/blob/main/docs/CASE_STUDY.fr.md) : découverte d’offres, préparation documentaire assistée par IA et revue humaine. Application personnelle Angular et TypeScript.
 - [Plotwise](https://github.com/PhilLeGoff/plotwise/blob/main/docs/CASE_STUDY.fr.md) : espace d’écriture avec analyse narrative, recherche sémantique et assistant IA. Projet collaboratif.
