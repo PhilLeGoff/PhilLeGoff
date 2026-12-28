@@ -13,7 +13,7 @@ Mon socle est **TypeScript, React, Node.js et MongoDB**. J’aime intégrer l’
 Komori réunit découverte, bibliothèque personnelle, nouveautés et progression de lecture dans une application adaptée aux différents écrans. Elle utilise Next.js, TypeScript, une API Fastify et SQLite.
 
 <p>
-  <img src="assets/komori-catalogue-desktop.png" alt="Catalogue de mangas et manhwas Komori sur ordinateur" height="300">
+  <img src="assets/komori-anime-desktop.png" alt="Découverte d’animés Komori sur ordinateur" height="300">
   <img src="assets/komori-reading-mobile.png" alt="Espace de lecture Komori sur mobile" height="300">
 </p>
 
