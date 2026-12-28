@@ -4,7 +4,7 @@
 
 Développeur full-stack basé à **Lyon**, avec plus de deux ans d’expérience professionnelle en développement logiciel. J’aime construire des produits utiles, comprendre les systèmes et partager mes connaissances avec une équipe.
 
-Ma stack principale est **TypeScript, React, Node.js et MongoDB**. J’intègre l’IA pour transformer des tâches complexes en expériences simples et utiles : explorer des documents, trouver la bonne information et accompagner la prise de décision.
+Ma stack principale est **TypeScript, React, Node.js et MongoDB**. J’intègre l’IA pour transformer des tâches complexes en expériences simples : explorer des documents, trouver la bonne information et accompagner la prise de décision.
 
 ## Projet principal : Komori
 

@@ -4,7 +4,7 @@
 
 I’m a full-stack developer in **Lyon, France**, with more than two years of professional software-development experience. I enjoy building useful products, understanding how systems work, and sharing what I learn with a team.
 
-My core stack is **TypeScript, React, Node.js and MongoDB**. I like integrating AI where it helps people get something done: processing documents, finding relevant information, understanding a manuscript, or preparing work for human review.
+My primary stack is **TypeScript, React, Node.js and MongoDB**. I integrate AI to turn complex tasks into simple experiences: exploring documents, finding the right information, and supporting decision-making.
 
 [Portfolio](https://www.webbyphil.net/) · [LinkedIn](https://www.linkedin.com/in/philippe-le-goff-35a12319a/) · [Email](mailto:webbyphil65@gmail.com) · [Français](README.fr.md)
 
